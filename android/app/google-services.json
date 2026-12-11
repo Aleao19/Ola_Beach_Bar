@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394613399988",
+    "project_id": "olasbeach-e9e07",
+    "storage_bucket": "olasbeach-e9e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394613399988:android:5da75e2e2a6fcc0eaed2e1",
+        "android_client_info": {
+          "package_name": "com.mycompany.olabeachbar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5qV8kUbreNEEcvHgyyPbdbZA4P0o6ymk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
